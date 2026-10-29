@@ -1,6 +1,6 @@
 # Software changes
 
-## 0.1.1 — 16 October 2026
+## 0.1.1: 16 October 2026
 
 Addresses [issue #1](https://github.com/weidufanling/elsewhere/issues/1) in the browser and local tools using one shared core:
 
